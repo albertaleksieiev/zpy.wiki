@@ -1,5 +1,5 @@
 ### Todos for V 0.1
-- [ ] Cool meme inside README.md
+- [x] Cool meme inside README.md
 - [ ] Autocomplete
 - [ ] Increase perfomance
 - [ ] Modules inside list comprehension(http://stackoverflow.com/questions/11669379/undefined-global-in-list-generator-expression-using-python3-works-with-python2)
